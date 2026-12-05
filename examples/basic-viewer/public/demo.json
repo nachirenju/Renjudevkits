@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": "xy-top-left-0-14",
+  "record": {
+    "id": "sdk-demo",
+    "metadata": {
+      "black": "研究用サンプル",
+      "white": null,
+      "event": null,
+      "date": null,
+      "result": null,
+      "opening": {
+        "name": "タラグチ10（情報保存例・進行判定なし）",
+        "swaps": [],
+        "fifth_candidates": [],
+        "ten_candidates": [
+          [
+            6,
+            6
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "selected": null
+      },
+      "exampleOnly": true
+    },
+    "initial": {
+      "board": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "side": "Black",
+      "rules": "Renju",
+      "context": "FreePlay"
+    },
+    "tree": {
+      "root": "0",
+      "next": "4",
+      "nodes": {
+        "0": {
+          "id": "0",
+          "parent": null,
+          "children": [
+            "1"
+          ],
+          "action": null,
+          "annotations": {
+            "comment": "SDK生成の研究例。評価は表示確認用の架空値です。分岐を選択すると盤面が変わります。",
+            "candidates": [
+              {
+                "at": [
+                  7,
+                  7
+                ],
+                "label": "A",
+                "evaluations": [
+                  {
+                    "engine": "表示サンプル（解析なし）",
+                    "perspective": "Black",
+                    "unit": "score",
+                    "value": 120,
+                    "raw": "+120",
+                    "depth": 12,
+                    "nodes": null,
+                    "time_ms": null,
+                    "pv": []
+                  }
+                ]
+              }
+            ],
+            "evaluations": [],
+            "tags": [],
+            "sgf": {},
+            "sdkBoard": {
+              "arrows": [
+                {
+                  "color": null,
+                  "from": [
+                    5,
+                    5
+                  ],
+                  "to": [
+                    7,
+                    7
+                  ]
+                }
+              ],
+              "markers": [
+                {
+                  "at": [
+                    5,
+                    5
+                  ],
+                  "color": null,
+                  "text": "注"
+                }
+              ]
+            }
+          }
+        },
+        "1": {
+          "id": "1",
+          "parent": "0",
+          "children": [
+            "2",
+            "3"
+          ],
+          "action": {
+            "kind": "Move",
+            "value": {
+              "at": [
+                7,
+                7
+              ],
+              "stone": "Black"
+            }
+          },
+          "annotations": {
+            "comment": "",
+            "candidates": [],
+            "evaluations": [],
+            "tags": [],
+            "sgf": {}
+          }
+        },
+        "2": {
+          "id": "2",
+          "parent": "1",
+          "children": [],
+          "action": {
+            "kind": "Move",
+            "value": {
+              "at": [
+                7,
+                8
+              ],
+              "stone": "White"
+            }
+          },
+          "annotations": {
+            "comment": "",
+            "candidates": [],
+            "evaluations": [],
+            "tags": [],
+            "sgf": {}
+          }
+        },
+        "3": {
+          "id": "3",
+          "parent": "1",
+          "children": [],
+          "action": {
+            "kind": "Move",
+            "value": {
+              "at": [
+                8,
+                7
+              ],
+              "stone": "White"
+            }
+          },
+          "annotations": {
+            "comment": "",
+            "candidates": [],
+            "evaluations": [],
+            "tags": [],
+            "sgf": {}
+          }
+        }
+      }
+    }
+  }
+}

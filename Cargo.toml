@@ -1,0 +1,4 @@
+[workspace]
+members = ["crates/renju-core", "crates/renju-record", "crates/renju-storage", "crates/renju-tactics", "crates/renju-session", "crates/renju-wasm", "crates/renju-tauri", "crates/renju-ffi", "examples/basic-viewer/src-tauri"]
+exclude = ["audit", "audit/record-core"]
+resolver = "3"

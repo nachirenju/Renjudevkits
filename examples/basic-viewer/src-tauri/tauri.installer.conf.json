@@ -1,0 +1,19 @@
+{
+  "build": { "windows": { "staticVCRuntime": true } },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico"],
+    "licenseFile": "../../../LICENSE",
+    "resources": { "../../../LICENSE": "licenses/LICENSE" },
+    "windows": {
+      "webviewInstallMode": { "type": "offlineInstaller", "silent": true },
+      "nsis": {
+        "installMode": "currentUser",
+        "compression": "zlib",
+        "languages": ["Japanese", "English"],
+        "displayLanguageSelector": false
+      }
+    }
+  }
+}

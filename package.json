@@ -1,0 +1,35 @@
+{
+  "name": "renju-sdk-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "examples/basic-viewer"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "vite build --config examples/basic-viewer/vite.config.ts",
+    "dev": "vite --config examples/basic-viewer/vite.config.ts --host 127.0.0.1",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "playwright test",
+    "build:wasm": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-wasm.ps1",
+    "build:installer": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-installer.ps1"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "@tauri-apps/cli": "2.12.0",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "prettier": "3.6.2",
+    "tsx": "^4.20.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.6"
+  },
+  "license": "MIT"
+}

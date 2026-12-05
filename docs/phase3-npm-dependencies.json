@@ -1,0 +1,482 @@
+[
+  {
+    "name": "@esbuild/aix-ppc64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/android-arm",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/android-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/android-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/darwin-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/darwin-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/freebsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/freebsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-arm",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-ia32",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-loong64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-mips64el",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-ppc64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-riscv64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-s390x",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/linux-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/netbsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/netbsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/openbsd-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/openbsd-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/openharmony-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/sunos-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/win32-arm64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/win32-ia32",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@esbuild/win32-x64",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@playwright/test",
+    "version": "1.56.1",
+    "license": "Apache-2.0",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-android-arm-eabi",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-android-arm64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-android-x64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-darwin-arm64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-darwin-x64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-freebsd-arm64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-freebsd-x64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-arm-gnueabihf",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-arm-musleabihf",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-arm64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-arm64-musl",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-loong64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-loong64-musl",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-ppc64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-ppc64-musl",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-riscv64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-riscv64-musl",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-s390x-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-x64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-linux-x64-musl",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-openbsd-x64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-openharmony-arm64",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-win32-arm64-msvc",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-win32-ia32-msvc",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@types/estree",
+    "version": "1.0.10",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@types/node",
+    "version": "22.20.5",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@types/react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "csstype",
+    "version": "3.2.3",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "esbuild",
+    "version": "0.28.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "fsevents",
+    "version": "2.3.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "fsevents",
+    "version": "2.3.3",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "fsevents",
+    "version": "2.3.3",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "nanoid",
+    "version": "3.3.20",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "dev": true
+  },
+  {
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "playwright",
+    "version": "1.56.1",
+    "license": "Apache-2.0",
+    "dev": true
+  },
+  {
+    "name": "playwright-core",
+    "version": "1.56.1",
+    "license": "Apache-2.0",
+    "dev": true
+  },
+  {
+    "name": "postcss",
+    "version": "8.5.32",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "prettier",
+    "version": "3.6.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "dev": false
+  },
+  {
+    "name": "react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "dev": false
+  },
+  {
+    "name": "rollup",
+    "version": "4.68.2",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "dev": false
+  },
+  {
+    "name": "source-map-js",
+    "version": "1.2.2",
+    "license": "BSD-3-Clause",
+    "dev": true
+  },
+  {
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "tsx",
+    "version": "4.23.15",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "typescript",
+    "version": "5.9.3",
+    "license": "Apache-2.0",
+    "dev": true
+  },
+  {
+    "name": "undici-types",
+    "version": "6.21.0",
+    "license": "MIT",
+    "dev": true
+  },
+  {
+    "name": "vite",
+    "version": "7.3.6",
+    "license": "MIT",
+    "dev": true
+  }
+]

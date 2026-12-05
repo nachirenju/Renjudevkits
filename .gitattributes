@@ -1,0 +1,2 @@
+# Source snapshots are byte-exact provenance evidence, including line endings.
+crates/renju-tactics/tests/reference/* -text -whitespace

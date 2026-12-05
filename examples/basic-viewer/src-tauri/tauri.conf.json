@@ -1,0 +1,25 @@
+{
+  "productName": "Renju SDK Demo",
+  "version": "0.1.3",
+  "identifier": "local.renju.sdk.demo",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "windows": {
+      "staticVCRuntime": false
+    }
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "Renju SDK Demo",
+        "width": 1150,
+        "height": 850
+      }
+    ]
+  },
+  "bundle": {
+    "active": false
+  }
+}

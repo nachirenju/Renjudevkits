@@ -1,0 +1,10 @@
+[package]
+name = "renju-wasm"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+[lib]
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+renju-session = { path = "../renju-session" }
+wasm-bindgen = "=0.2.128"

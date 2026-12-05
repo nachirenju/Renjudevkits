@@ -1,0 +1,15 @@
+[package]
+name = "renju-ffi"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "C ABI for the Renju SDK"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+renju-session = { path = "../renju-session" }
+
+[dev-dependencies]
+serde_json = "1"

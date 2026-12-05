@@ -1,0 +1,22 @@
+[
+  {
+    "file": "rust_renjulibviewer/renju_viewer/src/vcf/solver.rs",
+    "sha256": "324c56a47ea8a4bb33303f27595b0af5ad237a2901294f75ecb3667503413c0c"
+  },
+  {
+    "file": "rust_renjulibviewer/renju_viewer/src/vcf/VCF.rs",
+    "sha256": "14ef0cf1012cf843c5ee522cd6890e9fcd446f2e333f71eefb938fa1c551c4d5"
+  },
+  {
+    "file": "rust_renjulibviewer/renju_viewer/src/vcf/VCFThreat.rs",
+    "sha256": "b3b5cd7a9b8c8ec6e483ce4f529ba8d01b525c2343471b55e6e9adc7751b969d"
+  },
+  {
+    "file": "rust_renjulibviewer/renju_viewer/src/vcf/blackforbiddenmove.rs",
+    "sha256": "17d3a65f1e7d351c4384ba82ea1c665bcf5e45ff261ee8e2e2d3cfba4c4c0e40"
+  },
+  {
+    "file": "rust_renjulibviewer/renju_viewer/src/vcf/model.rs",
+    "sha256": "16241bda944400b806ad23ece70044fa2ec1b3c136d16acaf933ab3b877704d7"
+  }
+]

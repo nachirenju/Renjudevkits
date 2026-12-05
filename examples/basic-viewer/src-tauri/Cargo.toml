@@ -1,0 +1,13 @@
+[package]
+name = "renju-sdk-demo"
+version = "0.1.3"
+edition = "2024"
+license = "MIT"
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+[build-dependencies]
+tauri-build = { version = "=2.7.0", features = [] }
+[dependencies]
+tauri = { version = "=2.12.0", features = [] }
+renju-tauri = { path = "../../../crates/renju-tauri" }

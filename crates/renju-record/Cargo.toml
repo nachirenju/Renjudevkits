@@ -1,0 +1,11 @@
+[package]
+name = "renju-record"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Records, stable variation trees, replay and loss-aware JSON/SGF"
+
+[dependencies]
+renju-core = { path = "../renju-core", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

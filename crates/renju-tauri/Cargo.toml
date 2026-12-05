@@ -1,0 +1,11 @@
+[package]
+name = "renju-tauri"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+[dependencies]
+renju-session = { path = "../renju-session" }
+tauri = { version = "=2.12.0", features = ["image-png"] }
+tauri-plugin-dialog = "=2.8.0"
+tauri-plugin-clipboard-manager = "=2.3.2"
+tempfile = "3"

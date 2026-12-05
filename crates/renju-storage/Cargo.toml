@@ -1,0 +1,19 @@
+[package]
+name = "renju-storage"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "SQLite persistence and complete position search for Renju records"
+
+[dependencies]
+renju-core = { path = "../renju-core" }
+renju-record = { path = "../renju-record" }
+rusqlite = { version = "0.43", default-features = false, features = ["bundled"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bench]]
+name = "storage"
+harness = false
